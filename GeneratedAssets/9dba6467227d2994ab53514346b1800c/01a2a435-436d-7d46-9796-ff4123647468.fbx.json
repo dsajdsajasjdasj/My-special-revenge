@@ -1,0 +1,12 @@
+{
+    "asset": "9dba6467227d2994ab53514346b1800c",
+    "fileName": "01a2a435-436d-7d46-9796-ff4123647468.fbx",
+    "prompt": "Seamlessly looping neutral biped walking cycle, steady moderate forward walking cadence, in place, chest facing forward, alternating relaxed arm swing, clean heel-to-toe foot contact, no start or stop and no turning.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 1566575449,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

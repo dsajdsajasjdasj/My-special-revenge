@@ -1,0 +1,23 @@
+{
+    "asset": "7984987266c387d4ab9d50340e32b242",
+    "fileName": "01a2a004-ba3c-7ba5-9210-97a2dfddc946.fbx",
+    "prompt": "Faithfully reproduce the approved low-poly nerd protagonist reference as a lightweight game mesh. Preserve clear symmetric front T-pose, separated arms and legs, glasses, backpack and flat colors. Single original biped, no pedestal, no background geometry. Clean simple topology for biped skinning.",
+    "negativePrompt": "",
+    "model": "model3d-tripo3-1",
+    "modelName": "Tripo 3.1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "4af82ac220d832240b86bdcfb1df7093",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

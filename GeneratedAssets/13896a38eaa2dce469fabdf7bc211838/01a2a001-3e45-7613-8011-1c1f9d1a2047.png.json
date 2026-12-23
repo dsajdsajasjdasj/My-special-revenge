@@ -1,0 +1,31 @@
+{
+    "asset": "13896a38eaa2dce469fabdf7bc211838",
+    "fileName": "01a2a001-3e45-7613-8011-1c1f9d1a2047.png",
+    "prompt": "One original humanoid base campus NPC, young adult student, front-only game character reference for Sin Rastro designed for interchangeable hair and outfits. Strict orthographic full-body front view and symmetrical neutral T-pose, arms perfectly straight and exactly horizontal at shoulder height, legs parallel and slightly separated, head, hands, elbows, shoulders, knees and feet fully visible with generous space around every edge. Original 3D low-poly aesthetic, toy-like faceted geometry and slightly oversized angular head and hands; mitten-like hands with clear thumbs, clean understated geometric face, short simply shaped neutral brown hair that ends above neckline, fitted slate-blue plain crew-neck T-shirt, straight dark olive trousers with simple hems, warm-gray sneakers. No jacket, no accessories, no backpack, no seams that interrupt modular boundaries, minimal details, muted flat matte color blocks, softly lit, centered isolated single character on true transparent background, no shadows, no text, no other characters or views. Silhouette built for shared biped rigging, not a copy of any existing game character.",
+    "negativePrompt": "",
+    "model": "gemini-nano-banana-3",
+    "modelName": "Nano Banana 3",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0,
+    "dynamicParams": {
+        "serializedData": []
+    }
+}

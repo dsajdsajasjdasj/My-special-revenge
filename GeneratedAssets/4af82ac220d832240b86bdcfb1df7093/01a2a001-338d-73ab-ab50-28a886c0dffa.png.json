@@ -1,0 +1,31 @@
+{
+    "asset": "4af82ac220d832240b86bdcfb1df7093",
+    "fileName": "01a2a001-338d-73ab-ab50-28a886c0dffa.png",
+    "prompt": "Single original humanoid protagonist for the indie game Sin Rastro, nerdy young adult student, 3D low-poly game character mesh reference. Strict orthographic full-body FRONT view, neutral symmetric T-pose with both arms perfectly straight out horizontally at shoulder height and legs parallel slightly separated, hands elbows shoulders feet all fully visible with generous margin. Simplified faceted toy-like solid shapes, slightly oversized angular head, mitten-like hands with visible thumbs, distinctive chunky rectangular dark glasses, short unruly angular dark hair, slender shoulders, petrol-green cardigan over warm ivory collared shirt, wide charcoal trousers, off-white geometric sneakers, slim backpack with unobtrusive visible straps that do not collide with arms. Muted flat matte colors, clean color blocks, restrained geometric face with small eyes and straight eyebrows; original silhouette. Clear readable silhouette and unobstructed limbs, soft neutral studio light. Centered isolated character on true transparent background, no cast shadow, no props, no text, no border, no other characters or views. Not a copy of any existing game character.",
+    "negativePrompt": "",
+    "model": "gemini-nano-banana-3",
+    "modelName": "Nano Banana 3",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0,
+    "dynamicParams": {
+        "serializedData": []
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "asset": "71618c274fd63c943993a4e69f4a4101",
+    "fileName": "01a2a438-62cb-756d-b276-9c769b2882b9.fbx",
+    "prompt": "An in-place forward crouch-walking locomotion cycle, comfortable sustained half squat, center stays steady, alternating controlled short steps, never standing up, no turning, seamless loop for a stylized third-person game.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 842110071,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

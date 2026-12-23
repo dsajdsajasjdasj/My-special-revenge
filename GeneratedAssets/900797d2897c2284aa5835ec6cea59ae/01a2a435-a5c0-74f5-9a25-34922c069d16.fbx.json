@@ -1,0 +1,12 @@
+{
+    "asset": "900797d2897c2284aa5835ec6cea59ae",
+    "fileName": "01a2a435-a5c0-74f5-9a25-34922c069d16.fbx",
+    "prompt": "Seamless loop of a single upright humanoid holding a comfortable low crouched idle pose, feet planted, knees bent softly, slightly forward torso, subtle breathing only. Start and end already crouched; no steps, displacement, or props.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 1563578509,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

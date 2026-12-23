@@ -1,0 +1,12 @@
+{
+    "asset": "c5ea209c938769441a593a96b294bd36",
+    "fileName": "01a2a438-b15d-7c7d-ba01-78107f633a6a.fbx",
+    "prompt": "In-place crouched idle loop for a stylized third-person game. Maintain a comfortable half squat from first to last frame, planted feet, subtle breathing, no steps and no standing up, seamless loop.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 1807574329,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

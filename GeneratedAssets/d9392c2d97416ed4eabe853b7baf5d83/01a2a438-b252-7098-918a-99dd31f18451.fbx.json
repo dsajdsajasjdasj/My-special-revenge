@@ -1,0 +1,12 @@
+{
+    "asset": "d9392c2d97416ed4eabe853b7baf5d83",
+    "fileName": "01a2a438-b252-7098-918a-99dd31f18451.fbx",
+    "prompt": "Rightward lateral walking strafe cycle for a stylized third-person game. Keep chest, pelvis and gaze facing forward without turning. Feet step side to side to the character's right without crossing. In-place locomotion, no root translation, seamless loop.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 1927646728,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

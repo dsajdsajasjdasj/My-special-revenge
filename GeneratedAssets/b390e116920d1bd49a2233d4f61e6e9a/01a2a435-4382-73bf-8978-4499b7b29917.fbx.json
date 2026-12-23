@@ -1,0 +1,12 @@
+{
+    "asset": "b390e116920d1bd49a2233d4f61e6e9a",
+    "fileName": "01a2a435-4382-73bf-8978-4499b7b29917.fbx",
+    "prompt": "Loopable humanoid side-step locomotion cycle in place to the character's own right. Shoulders, head, hips and toes face straight ahead, the right foot opens sideways and the left foot closes without crossing. Repeated steady cadence with distinct support foot contacts, no turns, props, stops, or punches.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 1264707677,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

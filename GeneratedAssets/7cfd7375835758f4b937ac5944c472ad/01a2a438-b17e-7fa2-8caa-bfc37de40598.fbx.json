@@ -1,0 +1,12 @@
+{
+    "asset": "7cfd7375835758f4b937ac5944c472ad",
+    "fileName": "01a2a438-b17e-7fa2-8caa-bfc37de40598.fbx",
+    "prompt": "In-place neutral forward walking loop for a stylized third-person game. Natural relaxed arms, clear alternating heel-to-toe steps, one full gait cycle, no turning, seamless loop, facing forward throughout.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 239947858,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

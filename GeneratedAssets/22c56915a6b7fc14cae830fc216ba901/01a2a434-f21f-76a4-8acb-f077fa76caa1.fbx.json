@@ -1,0 +1,12 @@
+{
+    "asset": "22c56915a6b7fc14cae830fc216ba901",
+    "fileName": "01a2a434-f21f-76a4-8acb-f077fa76caa1.fbx",
+    "prompt": "Loopable videogame humanoid crouched walk in place, facing forward, low balanced stance, small measured alternating steps and steady hip height. First and last pose both in the same crouched walking phase, no standing up, no turn, no props.",
+    "negativePrompt": "",
+    "model": "uthana-text-to-motion-3",
+    "modelName": "Uthana Text to Motion 3.0",
+    "customSeed": 986170644,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}
